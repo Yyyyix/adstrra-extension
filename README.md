@@ -1,2 +1,24 @@
-# adstrra-extension
-The Adstrra Publisher extension allows users to monetize their browsing experience by displaying non-intrusive, relevant advertisements on websites. Features include customizable ad preferences, performance statistics tracking, and easy on/off toggle. The extension connects to the Adstrra advertising network to serve contextually appropriate ads.
+# Adstrra Publisher - Firefox Extension
+
+A Firefox extension that enables users to monetize their browsing experience through non-intrusive advertising.
+
+## Features
+- Non-intrusive ad placement
+- Real-time performance statistics
+- User-controlled toggle
+- Privacy-focused design
+
+## Installation
+1. Download from [Firefox Add-ons Store](#)
+2. Or load temporarily via `about:debugging`
+
+## Development
+```bash
+# Install web-ext
+npm install -g web-ext
+
+# Build extension
+web-ext build
+
+# Run for testing
+web-ext run
