@@ -1,3 +1,4 @@
+Copyright (c) 2024 [Adstrra Publisher]. All rights reserved.
 Mozilla Public License Version 2.0
 ==================================
 
